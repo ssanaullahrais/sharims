@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --sharim-bg: #000000;
+  --sharim-surface: #050505;
+  --sharim-surface-strong: #090909;
+  --sharim-line: rgba(255, 255, 255, 0.1);
+  --sharim-copy: rgba(255, 255, 255, 0.92);
+  --sharim-copy-muted: rgba(255, 255, 255, 0.68);
+  --sharim-copy-soft: rgba(255, 255, 255, 0.44);
+  --sharim-accent: #e7c348;
+  --sharim-accent-soft: #f5d773;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--sharim-bg);
+}
+
+body {
+  @apply text-white;
+  background:
+    radial-gradient(circle at top, rgba(231, 195, 72, 0.1), transparent 18%),
+    linear-gradient(180deg, #050505 0%, #000000 24%, #000000 100%);
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  font-family: "Manrope", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-heading {
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: -0.03em;
+}
+
+::selection {
+  background: rgba(231, 195, 72, 0.32);
+  color: #ffffff;
+}
+
+/* Legacy page palette normalization */
+.text-gray-200,
+.text-gray-300,
+.text-slate-300 {
+  color: var(--sharim-copy-muted) !important;
+}
+
+.text-gray-400,
+.text-slate-400,
+.text-gray-500,
+.text-slate-500 {
+  color: var(--sharim-copy-soft) !important;
+}
+
+.bg-gray-950,
+.bg-gray-900,
+.bg-gray-800,
+.bg-gray-700,
+.bg-neutral-950,
+.bg-neutral-900 {
+  background-color: var(--sharim-surface) !important;
+}
+
+.border-gray-700,
+.border-gray-600,
+.border-neutral-700 {
+  border-color: var(--sharim-line) !important;
+}
+
+.from-gray-950,
+.from-gray-900,
+.from-gray-800,
+.from-neutral-950,
+.from-neutral-900 {
+  --tw-gradient-from: #050505 var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(5 5 5 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+.to-gray-950,
+.to-gray-900,
+.to-gray-800,
+.to-neutral-950,
+.to-neutral-900 {
+  --tw-gradient-to: #090909 var(--tw-gradient-to-position) !important;
+}
+
+.bg-white\/10 {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}
+
+.hover\:bg-gray-750:hover {
+  background-color: var(--sharim-surface-strong) !important;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020202;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(231, 195, 72, 0.55);
+}

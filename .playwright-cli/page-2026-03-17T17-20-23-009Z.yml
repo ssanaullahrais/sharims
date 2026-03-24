@@ -1,0 +1,344 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "+92 322 9554145" [ref=e10] [cursor=pointer]:
+            - /url: tel:+923229554145
+            - img [ref=e11]
+            - generic [ref=e13]: +92 322 9554145
+          - link "hr@sharims.com" [ref=e14] [cursor=pointer]:
+            - /url: mailto:hr@sharims.com
+            - img [ref=e15]
+            - generic [ref=e17]: hr@sharims.com
+        - generic [ref=e19]:
+          - link "Facebook" [ref=e20] [cursor=pointer]:
+            - /url: https://www.facebook.com/Sharimsolutions
+            - img [ref=e21]
+          - link "Instagram" [ref=e23] [cursor=pointer]:
+            - /url: https://www.instagram.com/sharimsolutions
+            - img [ref=e24]
+          - link "LinkedIn" [ref=e26] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/sharimsolutions
+            - img [ref=e27]
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - link "Sharim Solutions logo Sharim Solutions Digital Business Partner" [ref=e31] [cursor=pointer]:
+            - /url: /
+            - img "Sharim Solutions logo" [ref=e33]
+            - generic [ref=e34]:
+              - generic [ref=e35]: Sharim Solutions
+              - generic [ref=e36]: Digital Business Partner
+          - button "Toggle menu" [active] [ref=e37]:
+            - img [ref=e367]
+        - generic [ref=e370]:
+          - generic [ref=e371]:
+            - link "Home" [ref=e372] [cursor=pointer]:
+              - /url: /
+            - link "About" [ref=e373] [cursor=pointer]:
+              - /url: /about
+            - link "Social Media" [ref=e374] [cursor=pointer]:
+              - /url: /social
+            - link "Contact" [ref=e375] [cursor=pointer]:
+              - /url: /contact
+          - button "Services" [ref=e377]:
+            - generic [ref=e378]: Services
+            - img [ref=e379]
+          - generic [ref=e381]:
+            - link "Explore Services" [ref=e382] [cursor=pointer]:
+              - /url: /#services
+            - link "Start a Project" [ref=e383] [cursor=pointer]:
+              - /url: /contact
+    - main [ref=e40]:
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: Production-ready digital services for growth, resilience, and daily operations
+          - heading "Build better digital systems for the way your business actually runs." [level=1] [ref=e48]
+          - paragraph [ref=e49]: Sharim Solutions combines web delivery, cybersecurity, digital marketing, sales support, and monitoring services to help businesses launch stronger, operate smarter, and stay protected.
+          - generic [ref=e50]:
+            - link "Discuss your project" [ref=e51] [cursor=pointer]:
+              - /url: /contact
+            - link "Explore services" [ref=e52] [cursor=pointer]:
+              - /url: "#services"
+          - generic [ref=e53]:
+            - generic [ref=e54]: Custom web platforms
+            - generic [ref=e55]: Security-minded delivery
+            - generic [ref=e56]: Sales and marketing support
+            - generic [ref=e57]: Monitoring and operations
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Sharim capability map
+            - heading "One partner across multiple critical functions" [level=2] [ref=e63]
+          - generic [ref=e64]:
+            - link "Web Development Custom websites, business platforms, and commerce experiences built to perform well and grow with your operations." [ref=e65] [cursor=pointer]:
+              - /url: /services/webdevelopment
+              - img [ref=e67]
+              - generic [ref=e70]:
+                - heading "Web Development" [level=3] [ref=e71]
+                - paragraph [ref=e72]: Custom websites, business platforms, and commerce experiences built to perform well and grow with your operations.
+              - img [ref=e73]
+            - link "Cyber Security Security assessments, protection planning, and practical cyber support for organizations that need stronger resilience." [ref=e75] [cursor=pointer]:
+              - /url: /services/cybersecurity
+              - img [ref=e77]
+              - generic [ref=e79]:
+                - heading "Cyber Security" [level=3] [ref=e80]
+                - paragraph [ref=e81]: Security assessments, protection planning, and practical cyber support for organizations that need stronger resilience.
+              - img [ref=e82]
+            - link "Digital Marketing SEO, paid campaigns, and social strategy focused on visibility, engagement, and qualified demand generation." [ref=e84] [cursor=pointer]:
+              - /url: /services/digitalmarketing
+              - img [ref=e86]
+              - generic [ref=e89]:
+                - heading "Digital Marketing" [level=3] [ref=e90]
+                - paragraph [ref=e91]: SEO, paid campaigns, and social strategy focused on visibility, engagement, and qualified demand generation.
+              - img [ref=e92]
+            - link "Sales Solutions Lead generation, outreach systems, and sales support services designed to keep your pipeline moving." [ref=e94] [cursor=pointer]:
+              - /url: /services/salesolution
+              - img [ref=e96]
+              - generic [ref=e97]:
+                - heading "Sales Solutions" [level=3] [ref=e98]
+                - paragraph [ref=e99]: Lead generation, outreach systems, and sales support services designed to keep your pipeline moving.
+              - img [ref=e100]
+            - link "Monitoring Services Operational monitoring and AI-assisted surveillance services that help teams protect assets and respond faster." [ref=e102] [cursor=pointer]:
+              - /url: /services/monitoringservices
+              - img [ref=e104]
+              - generic [ref=e106]:
+                - heading "Monitoring Services" [level=3] [ref=e107]
+                - paragraph [ref=e108]: Operational monitoring and AI-assisted surveillance services that help teams protect assets and respond faster.
+              - img [ref=e109]
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e113]: Service lines
+              - generic [ref=e114]: "5"
+            - generic [ref=e115]:
+              - generic [ref=e116]: Model
+              - generic [ref=e117]: Strategy to support
+            - generic [ref=e118]:
+              - generic [ref=e119]: Focus
+              - generic [ref=e120]: Business outcomes
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - paragraph [ref=e125]: Core services
+            - heading "A cleaner service story built around real business needs" [level=2] [ref=e126]
+          - paragraph [ref=e127]: Sharim Solutions supports the full business cycle with services that help you launch faster, protect critical systems, generate demand, and keep operations visible.
+        - generic [ref=e128]:
+          - link "Web Development Custom websites, business platforms, and commerce experiences built to perform well and grow with your operations. View service" [ref=e129] [cursor=pointer]:
+            - /url: /services/webdevelopment
+            - img [ref=e131]
+            - heading "Web Development" [level=3] [ref=e134]
+            - paragraph [ref=e135]: Custom websites, business platforms, and commerce experiences built to perform well and grow with your operations.
+            - generic [ref=e136]:
+              - text: View service
+              - img [ref=e137]
+          - link "Cyber Security Security assessments, protection planning, and practical cyber support for organizations that need stronger resilience. View service" [ref=e139] [cursor=pointer]:
+            - /url: /services/cybersecurity
+            - img [ref=e141]
+            - heading "Cyber Security" [level=3] [ref=e143]
+            - paragraph [ref=e144]: Security assessments, protection planning, and practical cyber support for organizations that need stronger resilience.
+            - generic [ref=e145]:
+              - text: View service
+              - img [ref=e146]
+          - link "Digital Marketing SEO, paid campaigns, and social strategy focused on visibility, engagement, and qualified demand generation. View service" [ref=e148] [cursor=pointer]:
+            - /url: /services/digitalmarketing
+            - img [ref=e150]
+            - heading "Digital Marketing" [level=3] [ref=e153]
+            - paragraph [ref=e154]: SEO, paid campaigns, and social strategy focused on visibility, engagement, and qualified demand generation.
+            - generic [ref=e155]:
+              - text: View service
+              - img [ref=e156]
+          - link "Sales Solutions Lead generation, outreach systems, and sales support services designed to keep your pipeline moving. View service" [ref=e158] [cursor=pointer]:
+            - /url: /services/salesolution
+            - img [ref=e160]
+            - heading "Sales Solutions" [level=3] [ref=e161]
+            - paragraph [ref=e162]: Lead generation, outreach systems, and sales support services designed to keep your pipeline moving.
+            - generic [ref=e163]:
+              - text: View service
+              - img [ref=e164]
+          - link "Monitoring Services Operational monitoring and AI-assisted surveillance services that help teams protect assets and respond faster. View service" [ref=e166] [cursor=pointer]:
+            - /url: /services/monitoringservices
+            - img [ref=e168]
+            - heading "Monitoring Services" [level=3] [ref=e170]
+            - paragraph [ref=e171]: Operational monitoring and AI-assisted surveillance services that help teams protect assets and respond faster.
+            - generic [ref=e172]:
+              - text: View service
+              - img [ref=e173]
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - paragraph [ref=e178]: Why Sharim
+          - heading "Built for companies that need execution without the noise" [level=2] [ref=e179]
+          - paragraph [ref=e180]: Sharim Solutions is positioned as a practical digital partner for organizations that need a better website, stronger protection, improved visibility, or more structured sales support without dealing with fragmented vendors.
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - generic [ref=e183]:
+                - img [ref=e184]
+                - heading "Business-first planning" [level=3] [ref=e187]
+              - paragraph [ref=e188]: We shape the work around your commercial goals, not just a list of features.
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - img [ref=e191]
+                - heading "Cross-functional delivery" [level=3] [ref=e195]
+              - paragraph [ref=e196]: Design, development, security, marketing, and sales support can move under one coordinated team.
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - img [ref=e199]
+                - heading "Clear communication" [level=3] [ref=e201]
+              - paragraph [ref=e202]: Expect straightforward updates, practical recommendations, and less guesswork during delivery.
+        - generic [ref=e203]:
+          - generic [ref=e205]:
+            - paragraph [ref=e206]: Delivery model
+            - heading "A straightforward path from idea to rollout" [level=2] [ref=e207]
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]: "01"
+              - generic [ref=e211]:
+                - heading "Discovery" [level=3] [ref=e212]
+                - paragraph [ref=e213]: We start with your business model, priorities, timelines, and operational constraints.
+            - generic [ref=e214]:
+              - generic [ref=e215]: "02"
+              - generic [ref=e216]:
+                - heading "Solution Design" [level=3] [ref=e217]
+                - paragraph [ref=e218]: The right mix of product, security, marketing, or sales systems is defined before build-out begins.
+            - generic [ref=e219]:
+              - generic [ref=e220]: "03"
+              - generic [ref=e221]:
+                - heading "Execution" [level=3] [ref=e222]
+                - paragraph [ref=e223]: Our team moves into implementation with production-minded design, testing, and rollout planning.
+            - generic [ref=e224]:
+              - generic [ref=e225]: "04"
+              - generic [ref=e226]:
+                - heading "Support" [level=3] [ref=e227]
+                - paragraph [ref=e228]: After launch, we help refine performance, fix gaps, and support long-term growth.
+      - generic [ref=e232]:
+        - generic [ref=e233]:
+          - paragraph [ref=e234]: Solution coverage
+          - heading "From launch and lead generation to security and monitoring" [level=2] [ref=e235]
+          - paragraph [ref=e236]: Whether you need one focused engagement or a broader transformation effort, Sharim Solutions can support the technology, marketing, sales, and operational layers that keep modern businesses moving.
+          - generic [ref=e237]:
+            - generic [ref=e238]:
+              - img [ref=e239]
+              - generic [ref=e242]: Digital products and modern web experiences
+            - generic [ref=e243]:
+              - img [ref=e244]
+              - generic [ref=e247]: Cybersecurity support and risk reduction
+            - generic [ref=e248]:
+              - img [ref=e249]
+              - generic [ref=e252]: Demand generation, outreach, and sales enablement
+            - generic [ref=e253]:
+              - img [ref=e254]
+              - generic [ref=e257]: Operational monitoring for smarter response
+        - generic [ref=e258]:
+          - generic [ref=e259]:
+            - img [ref=e260]
+            - heading "Structured delivery" [level=3] [ref=e263]
+            - paragraph [ref=e264]: Projects move through a clear process with milestones, priorities, and practical implementation steps.
+          - generic [ref=e265]:
+            - img [ref=e266]
+            - heading "Collaborative partnership" [level=3] [ref=e271]
+            - paragraph [ref=e272]: Teams work with one partner that can align execution across multiple functions instead of splitting work across vendors.
+          - generic [ref=e273]:
+            - img [ref=e274]
+            - heading "Security-aware execution" [level=3] [ref=e276]
+            - paragraph [ref=e277]: Security is treated as part of delivery, not an afterthought added once systems are already live.
+          - generic [ref=e278]:
+            - img [ref=e279]
+            - heading "Outcome focus" [level=3] [ref=e282]
+            - paragraph [ref=e283]: The work is designed to support measurable improvement in visibility, performance, protection, and sales activity.
+      - generic [ref=e286]:
+        - generic [ref=e287]:
+          - paragraph [ref=e288]: Start the conversation
+          - heading "Need a website overhaul, security support, or a more complete digital growth plan?" [level=2] [ref=e289]
+          - paragraph [ref=e290]: Reach out with the problem you are trying to solve. Sharim Solutions can help you scope the work, identify the right service mix, and move into execution with a cleaner plan.
+          - generic [ref=e291]:
+            - link "Contact Sharim Solutions" [ref=e292] [cursor=pointer]:
+              - /url: /contact
+            - link "Learn more about the team" [ref=e293] [cursor=pointer]:
+              - /url: /about
+        - generic [ref=e294]:
+          - link "Email hr@sharims.com" [ref=e295] [cursor=pointer]:
+            - /url: mailto:hr@sharims.com
+            - generic [ref=e296]:
+              - img [ref=e297]
+              - generic [ref=e299]: Email
+            - paragraph [ref=e300]: hr@sharims.com
+          - link "Phone +92 322 9554145" [ref=e301] [cursor=pointer]:
+            - /url: tel:+923229554145
+            - generic [ref=e302]:
+              - img [ref=e303]
+              - generic [ref=e305]: Phone
+            - paragraph [ref=e306]: +92 322 9554145
+          - link "Office DHA Phase 1, Sector-F, Islamabad, Pakistan" [ref=e307] [cursor=pointer]:
+            - /url: /contact
+            - generic [ref=e308]:
+              - img [ref=e309]
+              - generic [ref=e311]: Office
+            - paragraph [ref=e312]: DHA Phase 1, Sector-F, Islamabad, Pakistan
+    - contentinfo [ref=e313]:
+      - generic [ref=e316]:
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - link "Sharim Solutions logo Sharim Solutions Business-focused digital delivery" [ref=e319] [cursor=pointer]:
+              - /url: /
+              - img "Sharim Solutions logo" [ref=e321]
+              - generic [ref=e322]:
+                - generic [ref=e323]: Sharim Solutions
+                - generic [ref=e324]: Business-focused digital delivery
+            - paragraph [ref=e325]: Sharim Solutions helps businesses launch better digital products, strengthen security posture, improve sales execution, and manage day-to-day digital operations with confidence.
+            - generic [ref=e326]: Strategy, execution, and long-term support in one partner
+          - generic [ref=e327]:
+            - heading "Company" [level=3] [ref=e328]
+            - generic [ref=e329]:
+              - link "Home" [ref=e330] [cursor=pointer]:
+                - /url: /
+              - link "About" [ref=e331] [cursor=pointer]:
+                - /url: /about
+              - link "Social Media" [ref=e332] [cursor=pointer]:
+                - /url: /social
+              - link "Contact" [ref=e333] [cursor=pointer]:
+                - /url: /contact
+          - generic [ref=e334]:
+            - heading "Services" [level=3] [ref=e335]
+            - generic [ref=e336]:
+              - link "Web Development" [ref=e337] [cursor=pointer]:
+                - /url: /services/webdevelopment
+              - link "Cyber Security" [ref=e338] [cursor=pointer]:
+                - /url: /services/cybersecurity
+              - link "Digital Marketing" [ref=e339] [cursor=pointer]:
+                - /url: /services/digitalmarketing
+              - link "Sales Solutions" [ref=e340] [cursor=pointer]:
+                - /url: /services/salesolution
+              - link "Monitoring Services" [ref=e341] [cursor=pointer]:
+                - /url: /services/monitoringservices
+          - generic [ref=e342]:
+            - heading "Contact" [level=3] [ref=e343]
+            - generic [ref=e344]:
+              - generic [ref=e345]:
+                - img [ref=e346]
+                - paragraph [ref=e348]: Plaza 44-S, Flat 1, Second Floor, Sector-F, DHA Phase 1, Islamabad, Pakistan
+              - link "hr@sharims.com" [ref=e349] [cursor=pointer]:
+                - /url: mailto:hr@sharims.com
+                - img [ref=e350]
+                - generic [ref=e352]: hr@sharims.com
+              - link "+1 647 6004145" [ref=e353] [cursor=pointer]:
+                - /url: tel:+16476004145
+                - img [ref=e354]
+                - generic [ref=e356]: +1 647 6004145
+              - link "+92 322 9554145" [ref=e357] [cursor=pointer]:
+                - /url: tel:+923229554145
+                - img [ref=e358]
+                - generic [ref=e360]: +92 322 9554145
+            - link "Request a consultation" [ref=e361] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=e362]:
+          - paragraph [ref=e363]: Copyright 2026 Sharim Solutions. All rights reserved.
+          - paragraph [ref=e364]: Available for digital consulting, delivery, and support.
+  - generic:
+    - iframe [ref=e365]:
+      - generic [ref=f7e3]:
+        - generic [ref=f7e4]: "1"
+        - button "Chat widget" [ref=f7e5] [cursor=pointer]:
+          - img "Opens Chat This icon Opens the chat window." [ref=f7e8]
+    - iframe [ref=e366]:
+      - button "Close Chat attention grabber" [ref=f6e3] [cursor=pointer]:
+        - generic [ref=f6e4]:
+          - button "Close" [ref=f6e5]: 
+          - img "Chat attention grabber" [ref=f6e6]

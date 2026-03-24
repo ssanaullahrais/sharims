@@ -1,0 +1,37 @@
+# robots.txt for https://sharims.com
+
+# Allow all bots to crawl the entire site
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sharims.com/sitemap.xml
+
+# Crawl delay (optional, helps prevent server overload)
+Crawl-delay: 1
+
+# Disallow crawling of any admin or private directories (if any exist)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow all major search engine bots explicitly
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
