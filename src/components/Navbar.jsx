@@ -85,8 +85,8 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-[100]">
       <div className="border-b border-white/8 bg-black/92 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 text-sm text-white/68 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-center gap-4">
+        <div className="mx-auto flex max-w-7xl items-center justify-center sm:justify-between gap-3 px-4 py-2 text-sm text-white/68 sm:px-6 lg:px-8">
+          <div className="flex w-full sm:w-auto items-center justify-center sm:justify-start gap-4">
             <a
               href="tel:+923229554145"
               className="inline-flex items-center gap-2 transition hover:text-white"
@@ -107,7 +107,7 @@ export default function Navbar() {
             <span className="hidden rounded-full border border-[#e7c348]/25 bg-[#e7c348]/10 px-3 py-1 text-xs font-medium text-[#f5d773] sm:inline-flex">
               Web, security, growth, and monitoring
             </span>
-            <div className="flex items-center gap-2">
+            <div className="hidden sm:flex items-center gap-2">
               {socialLinks.map(({ href, label, icon: Icon }) => (
                 <a
                   key={label}
